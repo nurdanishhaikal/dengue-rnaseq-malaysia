@@ -1,0 +1,4 @@
+comparison	n_samples	up	down	note
+dengue (all) vs healthy	16	970	373	padj < 0.05 and |log2FC| > 1; group rows use unshrunk log2FC
+warning_signs vs healthy	13	1201	629	padj < 0.05 and |log2FC| > 1; group rows use unshrunk log2FC
+severe vs healthy	3	689	226	padj < 0.05 and |log2FC| > 1; group rows use unshrunk log2FC
