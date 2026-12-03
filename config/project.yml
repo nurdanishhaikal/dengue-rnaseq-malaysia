@@ -1,0 +1,6 @@
+# Settings shared by the scripts
+geo_accession: GSE279208
+bioproject: PRJNA1171376
+main_contrast: [dengue, healthy]   # tested group, reference group
+padj_cutoff: 0.05
+log2fc_cutoff: 1

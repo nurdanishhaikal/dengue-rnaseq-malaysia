@@ -1,0 +1,19 @@
+# Conda environment for this project (versions pinned once the analysis runs).
+# Create with:  conda env create -f environment.yml
+name: dengue-rnaseq
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.13
+  - pandas
+  - openpyxl
+  - xlrd
+  - r-base=4.4
+  - bioconductor-deseq2
+  - bioconductor-clusterprofiler
+  - bioconductor-org.hs.eg.db
+  - r-ggplot2
+  - r-pheatmap
+  - r-tidyverse
+  - r-rmarkdown

@@ -1,0 +1,20 @@
+# Data is downloaded by scripts, never committed
+data/raw/
+data/processed/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
