@@ -1,4 +1,6 @@
-# Conda environment for this project (versions pinned once the analysis runs).
+# Conda environment for this project. Versions match those used in the
+# analysis (see results/sessionInfo.txt). On Windows without conda, use
+# scripts/00_install_r_packages.R instead.
 # Create with:  conda env create -f environment.yml
 name: dengue-rnaseq
 channels:
@@ -6,14 +8,13 @@ channels:
   - bioconda
 dependencies:
   - python=3.13
-  - pandas
-  - openpyxl
-  - xlrd
-  - r-base=4.4
-  - bioconductor-deseq2
-  - bioconductor-clusterprofiler
-  - bioconductor-org.hs.eg.db
+  - r-base=4.6
+  - bioconductor-deseq2=1.54
+  - bioconductor-apeglm=1.36
+  - bioconductor-fgsea=1.40
+  - bioconductor-clusterprofiler=4.22
+  - bioconductor-org.hs.eg.db=3.24
+  - r-msigdbr
   - r-ggplot2
+  - r-ggrepel
   - r-pheatmap
-  - r-tidyverse
-  - r-rmarkdown
